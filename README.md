@@ -3,7 +3,8 @@
 **Gooooose**  
 NLS Records · Midnight drop · 7 December 2026  
 Catalogue **NSR1140019** · published 2018  
-Masters **Ten Eight Seven** · visualist 41, 46, 43, 44, 45 · MP3 160k / 44.1 kHz / stereo
+Masters **Ten Eight Seven** · visualist 41, 46, 43, 44, 45 · MP3 160k / 44.1 kHz / stereo  
+A vinyl test pressing was made.
 
 Plate: [iama.cc/catalogue/architectures](https://iama.cc/catalogue/architectures/)  
 House: [iama.cc](https://iama.cc/)  
